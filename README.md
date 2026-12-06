@@ -13,4 +13,4 @@ A console simulation of smart home devices, built in Java to practice inheritanc
 
 ## How to run
 1. Compile: `javac *.java`
-2. Run: `java SmartHomeSimulator`
+2. Run: `java SmartHome`
