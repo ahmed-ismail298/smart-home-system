@@ -1,7 +1,7 @@
 public class SmartLight extends Device {
 
     int level;
-    int previos;
+    int previous;
 
     SmartLight(String name, boolean isOn, int level){
         super(name, isOn);
@@ -31,8 +31,8 @@ public class SmartLight extends Device {
     
     @Override 
     void turnOn(){
-        if  (previos != 0){
-            this.level = previos;
+        if  (previous != 0){
+            this.level = previous;
         } else if (this.level == 0){
             this.level = 50;
         }
@@ -42,7 +42,7 @@ public class SmartLight extends Device {
 
     @Override 
     void turnOff(){
-        previos = this.level;
+        previous = this.level;
         this.level = 0;
         isOn = false;
         System.out.println("Turned off");
